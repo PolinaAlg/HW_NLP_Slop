@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+models/base/
+models/dev.pt
+predictions.csv
+data/cc_raw/
+data/ood_raw/
+models/split.pt

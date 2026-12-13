@@ -1,0 +1,22 @@
+{
+  "sample_n": 20,
+  "same_predictions": true,
+  "max_score_difference": 0.0,
+  "edge_n": 6,
+  "public_n": 4113,
+  "finite_scores": true,
+  "official_evaluator_unchanged": true,
+  "seconds": {
+    "sample_1": 18.43003730000055,
+    "sample_2": 18.116267099998367,
+    "edge": 18.06082569999853,
+    "public": 38.62521399999969,
+    "official_evaluate": 11.445610800001305
+  },
+  "python": "3.12.0",
+  "torch": "2.6.0+cu126",
+  "method": "encoder",
+  "uses_gpu": true,
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

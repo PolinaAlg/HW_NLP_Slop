@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "max_chars": 10000,
+  "embedding": {
+    "id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+  },
+  "generators": [
+    {
+      "id": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "languages": [
+        "en",
+        "ru"
+      ]
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "languages": [
+        "en",
+        "ru"
+      ]
+    },
+    {
+      "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "languages": [
+        "en"
+      ]
+    }
+  ],
+  "fineweb_revisions": {
+    "HuggingFaceFW/fineweb": "9bb295ddab0e05d785b879661af7260fed5140fc",
+    "HuggingFaceFW/fineweb-2": "af9c13333eb981300149d5ca60a8e9d659b276b9"
+  }
+}

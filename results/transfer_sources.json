@@ -1,0 +1,14 @@
+[
+  {
+    "id": "desklib/ai-text-detector-v1.01",
+    "revision": "5fdea974cd4287c61674951ec78803aa274e2fb7",
+    "gated": false,
+    "license": "mit"
+  },
+  {
+    "id": "toiletsandpaper/russian-ai-text-detector-modernbert",
+    "revision": "00141fe7ab18291ef0c4ab75bc00c0797e590a8b",
+    "gated": false,
+    "license": "apache-2.0"
+  }
+]
